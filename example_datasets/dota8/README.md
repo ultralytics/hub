@@ -18,7 +18,7 @@ Enhance your experience with DOTA8 and Ultralytics tools using these valuable re
 
 - [Ultralytics Platform Datasets](https://docs.ultralytics.com/platform/data/datasets): Step-by-step guide to uploading, analyzing, and preparing datasets like DOTA8.
 - [Ultralytics Documentation](https://docs.ultralytics.com): Comprehensive guides on model usage, best practices, and advanced features.
-- [COCO Dataset Overview](https://docs.ultralytics.com/datasets/detect/coco): Learn more about the full COCO dataset and its applications in computer vision.
+- [DOTA Dataset Overview](https://docs.ultralytics.com/datasets/obb/dota-v2): Learn more about the full DOTA dataset and its applications in aerial object detection.
 - [Ultralytics Models](https://docs.ultralytics.com/models): Explore available YOLO models for object detection, segmentation, and more.
 - [Ultralytics Discord Community](https://discord.com/invite/ultralytics): Connect with users, developers, and the Ultralytics team for real-time discussions.
 - [Ultralytics Community Forums](https://community.ultralytics.com): Share your projects, ask questions, and engage with the broader Ultralytics community.

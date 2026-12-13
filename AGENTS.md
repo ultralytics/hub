@@ -1,8 +1,6 @@
 # AGENTS.md
 
-This file provides guidance to AI coding agents (Claude Code, etc.) when working with code in this repository. CLAUDE.md is a symlink to this file.
-
-This repository (AGPL-3.0) is the historical home of Ultralytics HUB, which shut down on July 31, 2026 and was replaced by [Ultralytics Platform](https://platform.ultralytics.com). It now holds only the Platform redirect READMEs, sample datasets, and GitHub workflows.
+Historical home of Ultralytics HUB, which shut down on July 31, 2026 and was replaced by [Ultralytics Platform](https://platform.ultralytics.com).
 
 ## Core Principles (CRITICAL)
 
@@ -30,23 +28,17 @@ After opening a PR:
 
 ## Commands
 
+No code, tests, build, or release exist here. On PRs, `format.yml` (Ultralytics Actions) runs Prettier and codespell (`links: false`) and pushes fix commits; links are checked only by the manually dispatched lychee workflow `links.yml`. Reproduce the formatting locally with:
+
 ```bash
-# Format/lint (mirrors Ultralytics Actions; source of truth: action.yml in ultralytics/actions)
-npx prettier --write --print-width 120 "**/*.{md,yml,yaml,json}"
+npx prettier --write --print-width 120 "**/*.{md,yml,yaml}"
 ```
 
-- There is no unit-test suite, coverage, package build, or live HUB CI. The manually dispatched lychee workflow in `links.yml` checks repository links.
+## Where to look
 
-## Architecture
-
-This is the historical repository for Ultralytics HUB, which was deprecated and shut down on July 31, 2026, and fully replaced by Ultralytics Platform. The managed HUB-to-Platform migration was completed during Q2 2026 before shutdown; HUB APIs, services, and API keys no longer work. The repository contains no Python package: just the Platform redirect READMEs, extracted sample datasets in `example_datasets/` (YOLO-format coco8/coco8-human/coco8-pose/coco8-seg/dota8 and a classification folder layout in imagenet10), and `.github/`. There is no release or publish pipeline — nothing is versioned or shipped from here.
-
-`format.yml` runs Ultralytics Actions on PR events: it pushes auto-format commits to PR branches and adds AI labels and summaries. `links.yml` checks links by manual dispatch, and `cla.yml` handles CLA signing.
+- Platform redirect pages → `README.md`, `README.zh-CN.md` (mirror each other; apply content edits to both).
+- Sample datasets → `example_datasets/`: YOLO-format `coco8`, `coco8-seg`, `coco8-pose`, `coco8-human`, `dota8` (each with a dataset YAML and README) and the `imagenet10` classification folder layout.
 
 ## Conventions
 
-- License header (`# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license`) tops every `.py`/`.yml` file — Ultralytics Actions adds it automatically; don't add or revert it manually.
-- Prettier formats Markdown/YAML/JSON.
-- Do not add or recommend HUB APIs, training, inference, exports, or API keys, and never present the completed Q2 2026 migration as ongoing. Platform behavior is owned and tested outside this historical repository.
-- No repo version, dependency installation, or automated dependency update exists; the repository is a historical Platform redirect.
-- `README.md` and `README.zh-CN.md` mirror each other — apply content edits to both.
+- HUB APIs, services, and API keys no longer work and the HUB-to-Platform migration is complete: never add or recommend HUB workflows, or present the migration as ongoing. Platform behavior is owned and tested outside this repository.
